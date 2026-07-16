@@ -30,7 +30,7 @@ export class AuthController {
   @UseGuards(JwtAuthGuard)
   @Get('profile')
   async findall(@Req() req: Request) {
-    return req.user
+    return req.user 
   }
 }
 
